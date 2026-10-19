@@ -16,7 +16,7 @@
     #ambient { position: absolute; inset: -40px; background-size: cover; background-position: center bottom; filter: blur(22px) brightness(.55) saturate(1.1); }
     canvas { position: absolute; bottom: 0; display: block; image-rendering: pixelated; image-rendering: crisp-edges; touch-action: manipulation; }
     /* When the whole scene is shorter than the screen (portrait), melt the top edge into the room colour. */
-    canvas.has-gap { -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 48px); mask-image: linear-gradient(to bottom, transparent 0, #000 48px); }
+    canvas.has-gap { -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 48px, #000 calc(100% - 48px), transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 48px, #000 calc(100% - 48px), transparent 100%); }
 
     /* Candy pixel UI: chunky coloured buttons, black pixel outline, white shine dashes, stepped corners. */
     :root { --ink:#15102b; --blue:#5cc8ff; --pink:#ff6fa8; --purple:#a064ff; --yellow:#ffc15c; --shine:rgba(255,255,255,.9); }
@@ -84,7 +84,7 @@
 
     @media (prefers-reduced-motion: reduce) { html, body, #dock, #roomMenu { transition: none !important; } }
   </style>
-  <script type="module" crossorigin src="./assets/index-wZwTpv58.js"></script>
+  <script type="module" crossorigin src="./assets/index-CUbduVeV.js"></script>
 </head>
 <body>
   <div id="stage"><div id="ambient" aria-hidden="true"></div><canvas id="tank" role="img" aria-label="Interactive pixel aquarium. Tap the water to drop food."></canvas></div>
