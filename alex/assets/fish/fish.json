@@ -1,0 +1,97 @@
+{
+ "male": {
+  "canvas": [
+   364,
+   178
+  ],
+  "anchor": [
+   182,
+   90
+  ],
+  "groups": {
+   "male_right": [
+    "assets/fish/male/male_right_00.png",
+    "assets/fish/male/male_right_01.png",
+    "assets/fish/male/male_right_02.png",
+    "assets/fish/male/male_right_03.png",
+    "assets/fish/male/male_right_04.png",
+    "assets/fish/male/male_right_05.png",
+    "assets/fish/male/male_right_06.png",
+    "assets/fish/male/male_right_07.png",
+    "assets/fish/male/male_right_08.png",
+    "assets/fish/male/male_right_09.png"
+   ],
+   "male_left": [
+    "assets/fish/male/male_left_00.png",
+    "assets/fish/male/male_left_01.png",
+    "assets/fish/male/male_left_02.png",
+    "assets/fish/male/male_left_03.png",
+    "assets/fish/male/male_left_04.png",
+    "assets/fish/male/male_left_05.png",
+    "assets/fish/male/male_left_06.png",
+    "assets/fish/male/male_left_07.png",
+    "assets/fish/male/male_left_08.png",
+    "assets/fish/male/male_left_09.png"
+   ],
+   "male_idle": [
+    "assets/fish/male/male_idle_00.png",
+    "assets/fish/male/male_idle_01.png",
+    "assets/fish/male/male_idle_02.png",
+    "assets/fish/male/male_idle_03.png",
+    "assets/fish/male/male_idle_04.png",
+    "assets/fish/male/male_idle_05.png"
+   ],
+   "male_turn": [
+    "assets/fish/male/male_turn_00.png",
+    "assets/fish/male/male_turn_01.png",
+    "assets/fish/male/male_turn_02.png",
+    "assets/fish/male/male_turn_03.png"
+   ]
+  }
+ },
+ "female": {
+  "canvas": [
+   318,
+   120
+  ],
+  "anchor": [
+   159,
+   59
+  ],
+  "groups": {
+   "female_right": [
+    "assets/fish/female/female_right_00.png",
+    "assets/fish/female/female_right_01.png",
+    "assets/fish/female/female_right_02.png",
+    "assets/fish/female/female_right_03.png",
+    "assets/fish/female/female_right_04.png",
+    "assets/fish/female/female_right_05.png",
+    "assets/fish/female/female_right_06.png",
+    "assets/fish/female/female_right_07.png"
+   ],
+   "female_left": [
+    "assets/fish/female/female_left_00.png",
+    "assets/fish/female/female_left_01.png",
+    "assets/fish/female/female_left_02.png",
+    "assets/fish/female/female_left_03.png",
+    "assets/fish/female/female_left_04.png",
+    "assets/fish/female/female_left_05.png",
+    "assets/fish/female/female_left_06.png",
+    "assets/fish/female/female_left_07.png"
+   ],
+   "female_idle": [
+    "assets/fish/female/female_idle_00.png",
+    "assets/fish/female/female_idle_01.png",
+    "assets/fish/female/female_idle_02.png",
+    "assets/fish/female/female_idle_03.png",
+    "assets/fish/female/female_idle_04.png",
+    "assets/fish/female/female_idle_05.png"
+   ],
+   "female_turn": [
+    "assets/fish/female/female_turn_00.png",
+    "assets/fish/female/female_turn_01.png",
+    "assets/fish/female/female_turn_02.png"
+   ]
+  }
+ }
+}
