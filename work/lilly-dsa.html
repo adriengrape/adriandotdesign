@@ -98,9 +98,12 @@ if (sessionStorage.getItem("adrian-site-auth") !== "true") {
   </section>
 
   <section class="case-demo-section">
-    <p class="section-label">The Verdict Card (Interactive)</p>
-    <div class="case-demo-frame">
+    <p class="section-label">The Verdict Card (Interactive on Desktop)</p>
+    <div class="case-demo-frame case-demo-frame--desktop-only">
       <iframe src="../public/lilly/verdict/%5BCODEX%5D%20DSA%20v4.1%20Verdict%20Card%2C%20taste-first.html" title="Eli Lilly Design Standards Automation, live verdict card" loading="lazy"></iframe>
+    </div>
+    <div class="case-demo-frame case-demo-frame--mobile-only">
+      <img class="case-demo-media" src="../public/lilly/verdict-card-static.jpg" alt="Eli Lilly Design Standards Automation verdict card, showing a Did Not Pass verdict with interpretive findings beside the annotated screen" width="800" height="514" loading="lazy">
     </div>
   </section>
 

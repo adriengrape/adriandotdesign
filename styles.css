@@ -650,6 +650,10 @@ html.menu-open .mobile-menu {
   border: none;
 }
 
+.case-demo-frame--mobile-only {
+  display: none;
+}
+
 .case-demo-frame iframe {
   display: block;
   width: 100%;
@@ -1088,6 +1092,14 @@ html[data-theme="dark"] .work-item a:focus-visible .work-index-number {
 
   .case-demo-frame iframe {
     height: 480px;
+  }
+
+  .case-demo-frame--desktop-only {
+    display: none;
+  }
+
+  .case-demo-frame--mobile-only {
+    display: block;
   }
 
   .case-loop-grid {
