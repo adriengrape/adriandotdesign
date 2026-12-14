@@ -832,6 +832,10 @@ html.menu-open .mobile-menu {
   margin: 0;
 }
 
+.case-impact p + p {
+  margin-top: var(--space-md);
+}
+
 .case-back {
   padding: 0 var(--space-xl);
 }
