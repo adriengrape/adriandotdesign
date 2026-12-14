@@ -626,6 +626,10 @@ html.menu-open .mobile-menu {
   padding: 0 var(--space-xl) var(--space-2xl);
 }
 
+.case-demo-section--flush {
+  padding-bottom: 0;
+}
+
 .case-demo-section .section-label {
   padding: 0;
 }
@@ -633,6 +637,10 @@ html.menu-open .mobile-menu {
 .case-demo-frame {
   border: var(--rule-thick) solid var(--color-line);
   overflow: hidden;
+}
+
+.case-demo-frame--bare {
+  border: none;
 }
 
 .case-demo-frame iframe {
@@ -722,7 +730,8 @@ html.menu-open .mobile-menu {
   width: 100%;
 }
 
-.case-carousel-slide img {
+.case-carousel-slide img,
+.case-carousel-slide video {
   display: block;
   width: 100%;
   height: auto;

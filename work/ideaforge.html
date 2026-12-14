@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+if (sessionStorage.getItem("adrian-site-auth") !== "true") {
+  location.replace("../password.html?redirect=work/ideaforge.html");
+}
+</script>
+<title>Google IdeaForge — Adrian</title>
+<link rel="icon" href="../public/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="site-title" href="../index.html"><span class="site-logo" style="--logo-src: url('../public/logo.svg')" role="img" aria-label="— Adrian"></span></a>
+  <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+    <span class="menu-toggle-bar"></span>
+    <span class="menu-toggle-bar"></span>
+  </button>
+  <nav class="primary-nav" aria-label="Primary">
+    <a href="../index.html" class="nav-link is-active">Work</a>
+    <a href="../people.html" class="nav-link">People</a>
+    <a href="../about.html" class="nav-link">About</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode">
+      <svg class="theme-toggle-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+      <svg class="theme-toggle-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><line x1="12" y1="2" x2="12" y2="5"></line><line x1="12" y1="19" x2="12" y2="22"></line><line x1="2" y1="12" x2="5" y2="12"></line><line x1="19" y1="12" x2="22" y2="12"></line><line x1="4.5" y1="4.5" x2="6.5" y2="6.5"></line><line x1="17.5" y1="17.5" x2="19.5" y2="19.5"></line><line x1="4.5" y1="19.5" x2="6.5" y2="17.5"></line><line x1="17.5" y1="6.5" x2="19.5" y2="4.5"></line></svg>
+    </button>
+  </nav>
+</header>
+
+<nav class="mobile-menu" id="mobile-menu" data-mobile-menu aria-label="Mobile" hidden>
+    <a href="../index.html" class="mobile-nav-link is-active">Work</a>
+    <a href="../people.html" class="mobile-nav-link">People</a>
+    <a href="../about.html" class="mobile-nav-link">About</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode">
+      <svg class="theme-toggle-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+      <svg class="theme-toggle-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><line x1="12" y1="2" x2="12" y2="5"></line><line x1="12" y1="19" x2="12" y2="22"></line><line x1="2" y1="12" x2="5" y2="12"></line><line x1="19" y1="12" x2="22" y2="12"></line><line x1="4.5" y1="4.5" x2="6.5" y2="6.5"></line><line x1="17.5" y1="17.5" x2="19.5" y2="19.5"></line><line x1="4.5" y1="19.5" x2="6.5" y2="17.5"></line><line x1="17.5" y1="6.5" x2="19.5" y2="4.5"></line></svg>
+    </button>
+</nav>
+
+<main class="site-page case-study">
+
+  <section class="hero case-hero">
+    <p class="section-label"><a class="breadcrumb-link" href="../index.html">&larr; Work</a> / Classic</p>
+    <h1 class="hero-description">Google IdeaForge</h1>
+  </section>
+
+  <section class="case-overview">
+    <div class="case-overview-text">
+      <h2 class="case-heading">Overview</h2>
+
+      <div class="case-block">
+        <p class="case-block-label">Goal</p>
+        <p>Google Cloud approached Deloitte Digital to help bring a developer&rsquo;s idea from Google DeepMind to life. Most GenAI tools are built for execution, not true brainstorming &mdash; users get stuck in repetitive prompting loops, and open-ended ideation drains time without ever feeling genuinely creative. Google wanted a faster, more efficient alternative to iterative brainstorming, visualized in a way that stayed true to their own design language.</p>
+      </div>
+
+      <div class="case-block">
+        <p class="case-block-label">Solution</p>
+        <p>We directed and designed Google IdeaForge: a tournament-style brainstorming agent that runs hundreds of AI-generated ideas against a user&rsquo;s goal and scoring criteria, clusters and ranks them in real time, and surfaces a single, clearly justified winner. Working in weekly sprints, we prioritized proving each feature&rsquo;s downstream value over polish, aligned daily with Google&rsquo;s team leads, and adapted their Material Design 3 system &mdash; color, type, and spacing &mdash; so IdeaForge would feel natively Googley while finding its own balance of playfulness and clarity.</p>
+      </div>
+    </div>
+
+    <div class="case-divider" aria-hidden="true"></div>
+
+    <aside class="case-credits">
+      <div class="case-credit">
+        <p class="case-credit-role">Role</p>
+        <p class="case-credit-name">Creative Director</p>
+      </div>
+      <div class="case-credit">
+        <p class="case-credit-role">GCD</p>
+        <p class="case-credit-name">Juan Lozano</p>
+      </div>
+      <div class="case-credit">
+        <p class="case-credit-role">Product Designer</p>
+        <p class="case-credit-name">Grace Erya</p>
+      </div>
+      <div class="case-credit">
+        <p class="case-credit-role">Agency</p>
+        <p class="case-credit-name">Deloitte Digital</p>
+      </div>
+    </aside>
+  </section>
+
+  <section class="case-demo-section">
+    <p class="section-label">Preview</p>
+    <div class="case-demo-frame">
+      <img class="case-demo-media" src="../public/google/hero.png" alt="Google IdeaForge — new brainstorm entry point and idea clustering overview" width="7680" height="4320" loading="lazy">
+    </div>
+  </section>
+
+  <section class="case-demo-section">
+    <div class="case-carousel" data-carousel>
+      <div class="case-carousel-frame">
+        <ul class="case-carousel-track" data-carousel-track>
+          <li class="case-carousel-slide"><video src="../public/google/feature-input.mp4" width="1564" height="1080" autoplay muted loop playsinline></video></li>
+          <li class="case-carousel-slide"><video src="../public/google/feature-cluster.mp4" width="1112" height="720" autoplay muted loop playsinline></video></li>
+          <li class="case-carousel-slide"><video src="../public/google/feature-tournament.mp4" width="1112" height="720" autoplay muted loop playsinline></video></li>
+          <li class="case-carousel-slide"><video src="../public/google/feature-winner.mp4" width="1112" height="720" autoplay muted loop playsinline></video></li>
+        </ul>
+      </div>
+      <div class="case-carousel-controls">
+        <button type="button" class="case-carousel-btn" data-carousel-prev aria-label="Previous slide">&larr;</button>
+        <div class="case-carousel-dots" data-carousel-dots></div>
+        <button type="button" class="case-carousel-btn" data-carousel-next aria-label="Next slide">&rarr;</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-demo-section case-demo-section--flush">
+    <div class="case-demo-frame case-demo-frame--bare">
+      <img class="case-demo-media" src="../public/google/agent-concepts.gif" alt="Early personified agent-robot character concepts" width="2850" height="474" loading="lazy">
+    </div>
+  </section>
+
+  <section class="case-impact">
+    <h2 class="case-heading">Impact</h2>
+    <p>Google Cloud is currently developing an MVP of these designs, with early usability testing expected to follow.</p>
+  </section>
+
+  <section class="case-back">
+    <a class="btn-brutal" href="../index.html">&larr; Back to Work</a>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <span class="site-title">
+    <img src="../public/adriansito-portrait.png" alt="— Adrian" width="1254" height="1254">
+    <span class="footer-identity">
+      <span class="footer-name">Adrian Aguilar</span>
+      <span class="footer-location">Los Angeles</span>
+    </span>
+  </span>
+  <span class="footer-status" data-footer-status><span class="footer-status-dot" aria-hidden="true"></span><span data-footer-status-text>Currently designing</span></span>
+</footer>
+
+<script>
+(function () {
+  var root = document.querySelector("[data-carousel]");
+  if (!root) return;
+  var track = root.querySelector("[data-carousel-track]");
+  var slides = root.querySelectorAll(".case-carousel-slide");
+  var prevBtn = root.querySelector("[data-carousel-prev]");
+  var nextBtn = root.querySelector("[data-carousel-next]");
+  var dotsWrap = root.querySelector("[data-carousel-dots]");
+  var index = 0;
+
+  slides.forEach(function (_, i) {
+    var dot = document.createElement("button");
+    dot.type = "button";
+    dot.className = "case-carousel-dot";
+    dot.setAttribute("aria-label", "Go to slide " + (i + 1));
+    dot.addEventListener("click", function () { goTo(i); });
+    dotsWrap.appendChild(dot);
+  });
+  var dots = dotsWrap.querySelectorAll(".case-carousel-dot");
+
+  track.style.width = (slides.length * 100) + "%";
+  slides.forEach(function (slide) {
+    slide.style.width = (100 / slides.length) + "%";
+  });
+
+  function update() {
+    track.style.transform = "translateX(-" + (index * (100 / slides.length)) + "%)";
+    dots.forEach(function (d, i) {
+      d.classList.toggle("is-active", i === index);
+    });
+  }
+
+  function goTo(i) {
+    index = (i + slides.length) % slides.length;
+    update();
+  }
+
+  prevBtn.addEventListener("click", function () { goTo(index - 1); });
+  nextBtn.addEventListener("click", function () { goTo(index + 1); });
+
+  update();
+})();
+</script>
+
+<script>
+(function () {
+  var el = document.querySelector("[data-footer-status-text]");
+  if (!el) return;
+  var hour = Number(
+    new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", hour: "numeric", hour12: false }).format(new Date())
+  );
+  var text = "Currently sleeping";
+  if (hour >= 9 && hour < 17) {
+    text = "Currently designing";
+  } else if (hour >= 17 && hour < 20) {
+    text = "Currently playing tennis";
+  }
+  el.textContent = text;
+})();
+</script>
+
+
+<script>
+(function () {
+  var toggle = document.querySelector("[data-menu-toggle]");
+  var menu = document.querySelector("[data-mobile-menu]");
+  if (!toggle || !menu) return;
+
+  function setOpen(open) {
+    menu.hidden = !open;
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    document.documentElement.classList.toggle("menu-open", open);
+  }
+
+  toggle.addEventListener("click", function () {
+    setOpen(menu.hidden);
+  });
+
+  menu.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () { setOpen(false); });
+  });
+})();
+</script>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var stored = localStorage.getItem("theme");
+  if (stored === "dark" || stored === "light") {
+    root.setAttribute("data-theme", stored);
+  }
+
+  function isDark() {
+    var explicit = root.getAttribute("data-theme");
+    if (explicit === "dark") return true;
+    if (explicit === "light") return false;
+    return window.matchMedia("(prefers-color-scheme: dark)").matches;
+  }
+
+  function updateButtons() {
+    var dark = isDark();
+    document.querySelectorAll("[data-theme-toggle]").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", dark ? "true" : "false");
+      btn.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+    });
+  }
+
+  document.querySelectorAll("[data-theme-toggle]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var next = isDark() ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      localStorage.setItem("theme", next);
+      updateButtons();
+    });
+  });
+
+  updateButtons();
+})();
+</script>
+</body>
+</html>
