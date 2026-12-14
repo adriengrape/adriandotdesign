@@ -709,6 +709,41 @@ html.menu-open .mobile-menu {
   }
 }
 
+/* ---------- Case loop grid ---------- */
+
+.case-loop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-xl);
+}
+
+.case-loop-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1600 / 845;
+  object-fit: cover;
+  object-position: top;
+  border: var(--rule-thick) solid var(--color-line);
+}
+
+.case-loop-label {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: var(--text-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-ink-soft);
+  margin: var(--space-md) 0 var(--space-xs);
+}
+
+.case-loop-item p:not(.case-loop-label) {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  margin: 0;
+}
+
 /* ---------- Case carousel ---------- */
 
 .case-carousel-frame {
@@ -1042,6 +1077,10 @@ html[data-theme="dark"] .work-item a:focus-visible .work-index-number {
 
   .case-demo-frame iframe {
     height: 480px;
+  }
+
+  .case-loop-grid {
+    grid-template-columns: 1fr;
   }
 
   .case-impact {

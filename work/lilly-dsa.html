@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+if (sessionStorage.getItem("adrian-site-auth") !== "true") {
+  location.replace("../password.html?redirect=work/lilly-dsa.html");
+}
+</script>
+<title>Eli Lilly Design Standards Automation — Adrian</title>
+<link rel="icon" href="../public/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="site-title" href="../index.html"><span class="site-logo" style="--logo-src: url('../public/logo.svg')" role="img" aria-label="— Adrian"></span></a>
+  <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+    <span class="menu-toggle-bar"></span>
+    <span class="menu-toggle-bar"></span>
+  </button>
+  <nav class="primary-nav" aria-label="Primary">
+    <a href="../index.html" class="nav-link is-active">Work</a>
+    <a href="../people.html" class="nav-link">People</a>
+    <a href="../about.html" class="nav-link">About</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode">
+      <svg class="theme-toggle-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+      <svg class="theme-toggle-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><line x1="12" y1="2" x2="12" y2="5"></line><line x1="12" y1="19" x2="12" y2="22"></line><line x1="2" y1="12" x2="5" y2="12"></line><line x1="19" y1="12" x2="22" y2="12"></line><line x1="4.5" y1="4.5" x2="6.5" y2="6.5"></line><line x1="17.5" y1="17.5" x2="19.5" y2="19.5"></line><line x1="4.5" y1="19.5" x2="6.5" y2="17.5"></line><line x1="17.5" y1="6.5" x2="19.5" y2="4.5"></line></svg>
+    </button>
+  </nav>
+</header>
+
+<nav class="mobile-menu" id="mobile-menu" data-mobile-menu aria-label="Mobile" hidden>
+    <a href="../index.html" class="mobile-nav-link is-active">Work</a>
+    <a href="../people.html" class="mobile-nav-link">People</a>
+    <a href="../about.html" class="mobile-nav-link">About</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode">
+      <svg class="theme-toggle-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+      <svg class="theme-toggle-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><line x1="12" y1="2" x2="12" y2="5"></line><line x1="12" y1="19" x2="12" y2="22"></line><line x1="2" y1="12" x2="5" y2="12"></line><line x1="19" y1="12" x2="22" y2="12"></line><line x1="4.5" y1="4.5" x2="6.5" y2="6.5"></line><line x1="17.5" y1="17.5" x2="19.5" y2="19.5"></line><line x1="4.5" y1="19.5" x2="6.5" y2="17.5"></line><line x1="17.5" y1="6.5" x2="19.5" y2="4.5"></line></svg>
+    </button>
+</nav>
+
+<main class="site-page case-study">
+
+  <section class="hero case-hero">
+    <p class="section-label"><a class="breadcrumb-link" href="../index.html#vibe-coded">&larr; Work</a> / AI Work</p>
+    <h1 class="hero-description">Eli Lilly Design Standards Automation</h1>
+  </section>
+
+  <section class="case-overview">
+    <div class="case-overview-text">
+      <h2 class="case-heading">Overview</h2>
+
+      <div class="case-block">
+        <p class="case-block-label">Goal</p>
+        <p>Lilly&rsquo;s Creatives needed a way to put real design judgment in front of their teams at scale, with a verdict that showed its work instead of a bare pass or fail.</p>
+      </div>
+
+      <div class="case-block">
+        <p class="case-block-label">Solution</p>
+        <p>We built the verdict card first: one place for the end user to navigate a review&rsquo;s verdict and drill into the exact findings behind it. Once real Creatives compared it against their own taste, the gap showed immediately. An earlier version spent six rounds trying to tune the model toward matching their calls, and it didn&rsquo;t move. So we built a loop to close that gap instead: live Lilly.com pages get reviewed, the Creative team reacts directly on individual findings, and that feedback gets prepared into evals, structured material run through test rounds before it&rsquo;s tuned back into the skill. Each round is measured against the last before anything gets kept.</p>
+      </div>
+    </div>
+
+    <div class="case-divider" aria-hidden="true"></div>
+
+    <aside class="case-credits">
+      <div class="case-credit">
+        <p class="case-credit-role">Role</p>
+        <p class="case-credit-name">Creative Director</p>
+      </div>
+      <div class="case-credit">
+        <p class="case-credit-role">GCD</p>
+        <p class="case-credit-name">Aaron Weinstein</p>
+      </div>
+      <div class="case-credit">
+        <p class="case-credit-role">Senior Manager</p>
+        <p class="case-credit-name">Hana Shon</p>
+      </div>
+      <div class="case-credit">
+        <p class="case-credit-role">Product Lead</p>
+        <p class="case-credit-name">Easing Yu</p>
+      </div>
+      <div class="case-credit">
+        <p class="case-credit-role">Engineer</p>
+        <p class="case-credit-name">Tim Juravich</p>
+      </div>
+      <div class="case-credit">
+        <p class="case-credit-role">Client</p>
+        <p class="case-credit-name">Eli Lilly</p>
+      </div>
+      <div class="case-credit">
+        <p class="case-credit-role">Agency</p>
+        <p class="case-credit-name">Deloitte Digital</p>
+      </div>
+    </aside>
+  </section>
+
+  <section class="case-demo-section">
+    <p class="section-label">The Verdict Card</p>
+    <div class="case-demo-frame">
+      <iframe src="../public/lilly/verdict/%5BCODEX%5D%20DSA%20v4.1%20Verdict%20Card%2C%20taste-first.html" title="Eli Lilly Design Standards Automation, live verdict card" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <section class="case-impact">
+    <h2 class="case-heading">The Loop</h2>
+    <p class="case-block-label" style="margin-bottom: var(--space-lg);">Review &rarr; Feedback &rarr; Evals &rarr; Rounds &rarr; Results</p>
+    <div class="case-loop-grid">
+      <div class="case-loop-item">
+        <img src="../public/lilly/step2.webp" width="1600" height="844" alt="The feedback site reviewing the Lilly.com homepage, overall composition, big swings, and findings" loading="lazy">
+        <p class="case-loop-label">Review</p>
+        <p>A round begins here: the skill reviews a live Lilly.com page and lays out its overall read, its big swings, and every finding it found.</p>
+      </div>
+      <div class="case-loop-item">
+        <img src="../public/lilly/step3.webp" width="1600" height="846" alt="A single finding drilldown, with the Creative team agreeing, disagreeing, or agreeing with an adjustment" loading="lazy">
+        <p class="case-loop-label">Feedback</p>
+        <p>On each finding, the Creative team reacts in their own words: agree, disagree, or agree with an adjustment.</p>
+      </div>
+      <div class="case-loop-item">
+        <img src="../public/lilly/step4.webp" width="1600" height="845" alt="Preparing feedback, a Creative&#39;s own words turned into structured vocabulary and taste-tuning material for the skill" loading="lazy">
+        <p class="case-loop-label">Evals</p>
+        <p>Those reactions get prepared into evals: vocabulary terms, taste-tuning arguments, and &ldquo;do not flag&rdquo; cases, each tagged to the page it came from.</p>
+      </div>
+      <div class="case-loop-item">
+        <img src="../public/lilly/step5.webp" width="1600" height="918" alt="A merged pull request carrying that feedback into the skill on GitHub" loading="lazy">
+        <p class="case-loop-label">Rounds</p>
+        <p>A batch of evals merges into the skill through a pull request, reviewed and tested like any other change.</p>
+      </div>
+      <div class="case-loop-item">
+        <img src="../public/lilly/step7.webp" width="1600" height="844" alt="A results dashboard comparing one review round against the last" loading="lazy">
+        <p class="case-loop-label">Results</p>
+        <p>The next round runs against the same pages, and the results are compared directly against the round before it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-impact">
+    <h2 class="case-heading">What We Learned</h2>
+    <p>Taste isn&rsquo;t something an LLM arrives at out of the box, whether from a clever prompt or a longer rubric. What actually moves the needle is time investment: real designer feedback, prepared into evals, tested round over round, and tuned back in only when it measurably helps. That&rsquo;s slower than one well-crafted prompt, but it gets a model&rsquo;s output closer to consistent, trustworthy judgment.</p>
+  </section>
+
+  <section class="case-impact">
+    <h2 class="case-heading">Impact</h2>
+    <p>One round (r028) measured real drift against the round before it, across 13 live Lilly.com pages: 11 of 18 of the Creatives&rsquo; own vocabulary terms were in active use (down from 12), 8 of 13 reviews converged on a single read of the page (up from 7), and the model&rsquo;s point of view leaned against the page on 9 of 13 pages (down from 11). It also surfaced 24 new findings, dropped 27, and kept 35 from the prior round. The full loop (review, reaction, tuning, merge) ran for $22.</p>
+  </section>
+
+  <section class="case-back">
+    <a class="btn-brutal" href="../index.html">&larr; Back to Work</a>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <span class="site-title">
+    <img src="../public/adriansito-portrait.png" alt="— Adrian" width="1254" height="1254">
+    <span class="footer-identity">
+      <span class="footer-name">Adrian Aguilar</span>
+      <span class="footer-location">Los Angeles</span>
+    </span>
+  </span>
+  <span class="footer-status" data-footer-status><span class="footer-status-dot" aria-hidden="true"></span><span data-footer-status-text>Currently designing</span></span>
+</footer>
+
+<script>
+(function () {
+  var root = document.querySelector("[data-carousel]");
+  if (!root) return;
+  var track = root.querySelector("[data-carousel-track]");
+  var slides = root.querySelectorAll(".case-carousel-slide");
+  var prevBtn = root.querySelector("[data-carousel-prev]");
+  var nextBtn = root.querySelector("[data-carousel-next]");
+  var dotsWrap = root.querySelector("[data-carousel-dots]");
+  var index = 0;
+
+  slides.forEach(function (_, i) {
+    var dot = document.createElement("button");
+    dot.type = "button";
+    dot.className = "case-carousel-dot";
+    dot.setAttribute("aria-label", "Go to slide " + (i + 1));
+    dot.addEventListener("click", function () { goTo(i); });
+    dotsWrap.appendChild(dot);
+  });
+  var dots = dotsWrap.querySelectorAll(".case-carousel-dot");
+
+  track.style.width = (slides.length * 100) + "%";
+  slides.forEach(function (slide) {
+    slide.style.width = (100 / slides.length) + "%";
+  });
+
+  function update() {
+    track.style.transform = "translateX(-" + (index * (100 / slides.length)) + "%)";
+    dots.forEach(function (d, i) {
+      d.classList.toggle("is-active", i === index);
+    });
+  }
+
+  function goTo(i) {
+    index = (i + slides.length) % slides.length;
+    update();
+  }
+
+  prevBtn.addEventListener("click", function () { goTo(index - 1); });
+  nextBtn.addEventListener("click", function () { goTo(index + 1); });
+
+  update();
+})();
+</script>
+
+<script>
+(function () {
+  var el = document.querySelector("[data-footer-status-text]");
+  if (!el) return;
+  var hour = Number(
+    new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", hour: "numeric", hour12: false }).format(new Date())
+  );
+  var text = "Currently sleeping";
+  if (hour >= 9 && hour < 17) {
+    text = "Currently designing";
+  } else if (hour >= 17 && hour < 20) {
+    text = "Currently playing tennis";
+  }
+  el.textContent = text;
+})();
+</script>
+
+
+<script>
+(function () {
+  var toggle = document.querySelector("[data-menu-toggle]");
+  var menu = document.querySelector("[data-mobile-menu]");
+  if (!toggle || !menu) return;
+
+  function setOpen(open) {
+    menu.hidden = !open;
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    document.documentElement.classList.toggle("menu-open", open);
+  }
+
+  toggle.addEventListener("click", function () {
+    setOpen(menu.hidden);
+  });
+
+  menu.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () { setOpen(false); });
+  });
+})();
+</script>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var stored = localStorage.getItem("theme");
+  if (stored === "dark" || stored === "light") {
+    root.setAttribute("data-theme", stored);
+  }
+
+  function isDark() {
+    var explicit = root.getAttribute("data-theme");
+    if (explicit === "dark") return true;
+    if (explicit === "light") return false;
+    return window.matchMedia("(prefers-color-scheme: dark)").matches;
+  }
+
+  function updateButtons() {
+    var dark = isDark();
+    document.querySelectorAll("[data-theme-toggle]").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", dark ? "true" : "false");
+      btn.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+    });
+  }
+
+  document.querySelectorAll("[data-theme-toggle]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var next = isDark() ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      localStorage.setItem("theme", next);
+      updateButtons();
+    });
+  });
+
+  updateButtons();
+})();
+</script>
+</body>
+</html>
