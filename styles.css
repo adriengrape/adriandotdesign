@@ -24,6 +24,9 @@ html {
 
 body {
   margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
   font-family: var(--font-body);
   font-size: var(--text-md);
   color: var(--color-ink);
@@ -32,6 +35,10 @@ body {
   cursor: url("public/cursor-dot.svg") 16 16, auto;
   transition: background-color var(--dur-med) var(--ease-out),
               color var(--dur-med) var(--ease-out);
+}
+
+.site-page {
+  flex: 1 0 auto;
 }
 
 a:hover,
